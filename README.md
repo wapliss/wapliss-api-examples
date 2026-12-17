@@ -2,7 +2,7 @@
 
 Copy-paste examples to **send and receive WhatsApp messages from your own code or automations** with the [Wapliss](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-api-examples) REST API: curl, Node.js, Python and n8n, plus signed webhooks for incoming messages.
 
-Wapliss links your own WhatsApp number (like WhatsApp Web) and exposes it through an [MCP server for AI assistants](https://github.com/proteuscrypto/wapliss) **and** a REST API with webhooks. Same account, same send queue, same limits.
+Wapliss links your own WhatsApp number (like WhatsApp Web) and exposes it through an [MCP server for AI assistants](https://github.com/wapliss/wapliss) **and** a REST API with webhooks. Same account, same send queue, same limits.
 
 - Base URL: `https://wapliss.com/api/v1`
 - OpenAPI 3.1: [`https://wapliss.com/openapi.json`](https://wapliss.com/openapi.json)
@@ -202,9 +202,9 @@ No bulk or unsolicited messaging. Use it for conversations people expect (orders
 
 ## Related
 
-- [proteuscrypto/wapliss](https://github.com/proteuscrypto/wapliss): the MCP server for Claude, ChatGPT, Gemini, Copilot and other assistants
-- [proteuscrypto/whatsapp-ai-prompts](https://github.com/proteuscrypto/whatsapp-ai-prompts): prompts to use WhatsApp with AI
-- [proteuscrypto/whatsapp-mcp-guide](https://github.com/proteuscrypto/whatsapp-mcp-guide): options to connect WhatsApp to AI assistants
+- [wapliss/wapliss](https://github.com/wapliss/wapliss): the MCP server for Claude, ChatGPT, Gemini, Copilot and other assistants
+- [wapliss/whatsapp-ai-prompts](https://github.com/wapliss/whatsapp-ai-prompts): prompts to use WhatsApp with AI
+- [wapliss/whatsapp-mcp-guide](https://github.com/wapliss/whatsapp-mcp-guide): options to connect WhatsApp to AI assistants
 
 ---
 
