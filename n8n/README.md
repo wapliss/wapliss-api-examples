@@ -4,7 +4,7 @@ Uses only built-in nodes (**HTTP Request** and **Webhook**). No community node n
 
 ## Credentials
 
-1. In Wapliss: **Settings → API keys** → create a key (`wp_live_…`).
+1. In Wapliss: [API section](https://wapliss.com/app/api) → create a key (`wp_live_…`).
 2. In n8n: **Credentials → New → Header Auth**
    - Name: `Authorization`
    - Value: `Bearer wp_live_…`

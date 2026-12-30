@@ -23,7 +23,7 @@ Wapliss links your own WhatsApp number (like WhatsApp Web) and exposes it throug
 ## 1. Get an API key
 
 1. Create a free account at [wapliss.com](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-api-examples) and link WhatsApp with the QR code.
-2. Dashboard → **Settings → API keys** → create a key. It starts with `wp_live_`. Keep it secret.
+2. Dashboard → [API section](https://wapliss.com/app/api) → create a key. It starts with `wp_live_`. Keep it secret.
 
 ```bash
 export WAPLISS_KEY="wp_live_xxxxxxxxxxxxxxxx"
@@ -178,15 +178,20 @@ For files, `type` is `image`, `audio`, `video` or `document` and `data.media` ha
 { "success": false, "error": { "code": "missing_file_name", "message": "…" } }
 ```
 
-Codes: `missing_to`, `unsupported_type`, `missing_text`, `missing_url`, `invalid_url`, `missing_file_name`, `invalid_location`, `invalid_contact`, `invalid_poll`, `instance_not_found`, `quota_exceeded`.
+Codes: `missing_to`, `unsupported_type`, `missing_text`, `missing_url`, `invalid_url`, `missing_file_name`, `invalid_location`, `invalid_contact`, `invalid_poll`, `instance_not_found`, `quota_exceeded`, `new_contact_limit`.
+
+`new_contact_limit` comes with HTTP 429 and a `Retry-After` header: wait that many seconds before messaging another new contact.
 
 ## Limits
 
-| | Free | Pro (US$ 7/month) |
+| | Free | Pro (US$ 7/month or US$ 70/year) |
 | --- | --- | --- |
 | Messages sent per day (API + AI) | 100, to up to 3 contacts | 2,000 per number |
-| Chats readable by API | 3 (pinned or most recent), last 7 days | All, full history |
+| New contacts per number | — | 30 per hour, 100 per day |
+| Chats readable by API | 3, chosen by you, last 30 days | All, full history |
 | Files through the API | No | Yes |
+
+A new contact is a person who has never written to that number. The cap protects your number from WhatsApp blocks; replies, existing chats and groups are not counted. First messages to new contacts go out a few seconds apart.
 
 No bulk or unsolicited messaging. Use it for conversations people expect (orders, bookings, support), and follow WhatsApp's terms. Pricing: [wapliss.com/pricing](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-api-examples).
 
